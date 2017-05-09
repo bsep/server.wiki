@@ -3,6 +3,8 @@
 Start the server with command: `seps -p 8080 -c bsep:1234`
 
 * `-c` sets username and password separated by a colon.
+* `-d` enables network logger
+* `-o` opens server location in browser
 * `-p` sets port number used by the server.
 * `-h` shows help
 
