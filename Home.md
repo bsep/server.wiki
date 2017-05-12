@@ -16,7 +16,3 @@ You can edit them however as you wish.
 ## *plugins* folder
 
 This folder contains your search engine plugin files (XML).
-
-### Packs
-
-❗️ Downloading a pack requires 7-Zip program (`7za.exe` for unpacking) in **_%PATH%_**.
